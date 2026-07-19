@@ -88,10 +88,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .button:hover { transform: translateY(-2px); }
 .button.primary { border-color: transparent; color: #070910; background: #ffffff; box-shadow: 0 18px 60px rgba(255, 255, 255, .12); }
 .button.secondary { background: rgba(255,255,255,.035); }
-.hero-process { margin-top: 42px; color: #7f8798; }
-.hero-process span { display: block; margin-bottom: 12px; font-size: 14px; font-weight: 650; }
-.hero-process strong { color: #aeb5c7; font-size: 20px; line-height: 1.35; }
-.hero-process em { color: #9b6dff; font-style: normal; }
 .hero-skill-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px 12px; align-content: center; justify-self: end; width: min(552px, 100%); }
 .hero-skill-card { min-height: 144px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; border: 1px solid rgba(255,255,255,.12); border-radius: 14px; background: rgba(35, 37, 55, .76); box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 26px 70px rgba(0,0,0,.18); backdrop-filter: blur(12px); }
 .hero-skill-icons { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 24px; }
@@ -228,7 +224,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .hero h1 span { font-size: 55px; }
   .hero-copy > p { font-size: 16px; }
   .hero-actions { flex-direction: column; align-items: stretch; }
-  .hero-process strong { font-size: 17px; }
   .hero-skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero-skill-card { min-height: 120px; }
   .tech-carousel-section { min-height: 440px; }

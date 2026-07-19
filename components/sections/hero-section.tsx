@@ -102,10 +102,6 @@ export function HeroSection() {
             <a className="button primary" href="#projects">View Projects <IconArrowDown size={18} /></a>
             <a className="button secondary" href="#experience">Resume <IconFileText size={18} /></a>
           </div>
-          <div className="hero-process" aria-label="How I build systems">
-            <span>How I build systems</span>
-            <strong>Research -&gt; Build -&gt; Deploy -&gt; <em>Scale</em></strong>
-          </div>
         </Reveal>
         <Reveal className="hero-skill-grid" delay={0.15}>
           {heroTiles.map((tile) => (
