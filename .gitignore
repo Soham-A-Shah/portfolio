@@ -4,6 +4,7 @@ node_modules/
 # Next.js
 .next/
 out/
+.vercel/
 
 # Production
 build/
@@ -32,3 +33,5 @@ coverage/
 *.swo
 .vscode/
 .idea/
+.vercel
+.env*
