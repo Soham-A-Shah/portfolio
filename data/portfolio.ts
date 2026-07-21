@@ -33,6 +33,17 @@ export const projects: Project[] = [
     demoHref: "",
     accent: "moderation",
   },
+  {
+    title: "Eleven Madison Park Q&A Chatbot",
+    description:
+      "Built a FastAPI-based RAG chatbot that answers questions about Eleven Madison Park using scraped restaurant website data. The system uses OpenAI embeddings with Pinecone vector search for retrieval, an OpenAI chat model for response generation, and a custom browser-based chat UI. Deployed on Render with a Hostinger-managed custom subdomain.",
+    tags: ["FastAPI", "OpenAI API", "Pinecone", "RAG", "JavaScript", "Render"],
+    metric: "Restaurant Q&A chatbot",
+    detailsHref: "",
+    githubHref: "https://github.com/Soham-A-Shah/leven-madison-qa-bot",
+    demoHref: "https://eleven-madison-chatbot.thesohamshah.com",
+    accent: "restaurant",
+  },
 ];
 
 export const experiences: Experience[] = [
